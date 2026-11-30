@@ -3,8 +3,8 @@
     "nome": "Oggi",
     "formato": "304x154",
     "formato_categoria": "default",
-    "quota": 10.2,
-    "segnali_osservati": 1377,
+    "quota": 9.8,
+    "segnali_osservati": 1412,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -27,8 +27,8 @@
       "lifestyle"
     ],
     "prima_osservazione": "2026-09-09",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "criteo.net",
       "giorni_consecutivi": 1
@@ -44,8 +44,8 @@
     "nome": "La Gazzetta del Mezzogiorno",
     "formato": "Formato vario",
     "formato_categoria": "default",
-    "quota": 9.6,
-    "segnali_osservati": 1292,
+    "quota": 9.3,
+    "segnali_osservati": 1334,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -67,8 +67,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -84,8 +84,8 @@
     "nome": "L'Unione Sarda",
     "formato": "304x154",
     "formato_categoria": "default",
-    "quota": 8.0,
-    "segnali_osservati": 1081,
+    "quota": 7.7,
+    "segnali_osservati": 1107,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -108,8 +108,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 11,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 12,
     "campagna_probabile": {
       "dominio": "googlesyndication.com",
       "giorni_consecutivi": 1
@@ -127,8 +127,8 @@
     "nome": "Autosprint",
     "formato": "Formato vario",
     "formato_categoria": "default",
-    "quota": 5.8,
-    "segnali_osservati": 782,
+    "quota": 6.1,
+    "segnali_osservati": 877,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -151,8 +151,8 @@
       "sport"
     ],
     "prima_osservazione": "2026-09-09",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "rubiconproject.com",
       "giorni_consecutivi": 1
@@ -165,10 +165,131 @@
     "contatto_pubblicitario_url": null
   },
   {
+    "nome": "Giornale di Sicilia",
+    "formato": "Formato vario",
+    "formato_categoria": "default",
+    "quota": 5.2,
+    "segnali_osservati": 743,
+    "domini_ad_distinti": [
+      "adform.net",
+      "adition.com",
+      "adnxs.com",
+      "amazon-adsystem.com",
+      "casalemedia.com",
+      "criteo.com",
+      "criteo.net",
+      "doubleclick.net",
+      "googlesyndication.com",
+      "openx.net",
+      "outbrain.com",
+      "pubmatic.com",
+      "rubiconproject.com",
+      "smartadserver.com",
+      "taboola.com"
+    ],
+    "categorie": [
+      "generalista"
+    ],
+    "prima_osservazione": "2026-09-03",
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
+    "campagna_probabile": {
+      "dominio": "doubleclick.net",
+      "giorni_consecutivi": 1
+    },
+    "posizionamento_consigliato": {
+      "zona": "sopra la piega",
+      "inserzionisti_rilevati_qui": 4,
+      "inserzionisti_rilevati_altrove": {}
+    },
+    "contatto_pubblicitario_url": "https://gds.it/pubblicita/"
+  },
+  {
+    "nome": "Corriere dello Sport",
+    "formato": "304x154",
+    "formato_categoria": "default",
+    "quota": 5.2,
+    "segnali_osservati": 750,
+    "domini_ad_distinti": [
+      "adform.net",
+      "adition.com",
+      "adnxs.com",
+      "amazon-adsystem.com",
+      "casalemedia.com",
+      "criteo.com",
+      "criteo.net",
+      "doubleclick.net",
+      "googlesyndication.com",
+      "openx.net",
+      "outbrain.com",
+      "pubmatic.com",
+      "rubiconproject.com",
+      "smartadserver.com",
+      "taboola.com"
+    ],
+    "categorie": [
+      "sport"
+    ],
+    "prima_osservazione": "2026-09-03",
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
+    "campagna_probabile": {
+      "dominio": "adnxs.com",
+      "giorni_consecutivi": 1
+    },
+    "posizionamento_consigliato": {
+      "zona": "sopra la piega",
+      "inserzionisti_rilevati_qui": 9,
+      "inserzionisti_rilevati_altrove": {}
+    },
+    "contatto_pubblicitario_url": "https://www.sportnetwork.it/"
+  },
+  {
+    "nome": "Tuttosport",
+    "formato": "304x154",
+    "formato_categoria": "default",
+    "quota": 5.2,
+    "segnali_osservati": 740,
+    "domini_ad_distinti": [
+      "adform.net",
+      "adition.com",
+      "adnxs.com",
+      "amazon-adsystem.com",
+      "casalemedia.com",
+      "criteo.com",
+      "criteo.net",
+      "doubleclick.net",
+      "google.com/pagead",
+      "googlesyndication.com",
+      "openx.net",
+      "outbrain.com",
+      "pubmatic.com",
+      "rubiconproject.com",
+      "smartadserver.com",
+      "taboola.com"
+    ],
+    "categorie": [
+      "sport"
+    ],
+    "prima_osservazione": "2026-09-03",
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
+    "campagna_probabile": {
+      "dominio": "criteo.com",
+      "giorni_consecutivi": 1
+    },
+    "posizionamento_consigliato": {
+      "zona": "sopra la piega",
+      "inserzionisti_rilevati_qui": 11,
+      "inserzionisti_rilevati_altrove": {}
+    },
+    "contatto_pubblicitario_url": "https://www.sportnetwork.it/"
+  },
+  {
     "nome": "Il Sole 24 Ore",
     "formato": "167x203",
     "formato_categoria": "default",
-    "quota": 5.4,
+    "quota": 5.1,
     "segnali_osservati": 731,
     "domini_ad_distinti": [
       "adform.net",
@@ -208,173 +329,11 @@
     "contatto_pubblicitario_url": "http://www.astetribunali24.ilsole24ore.com/"
   },
   {
-    "nome": "Giornale di Sicilia",
-    "formato": "Formato vario",
-    "formato_categoria": "default",
-    "quota": 5.2,
-    "segnali_osservati": 696,
-    "domini_ad_distinti": [
-      "adform.net",
-      "adition.com",
-      "adnxs.com",
-      "amazon-adsystem.com",
-      "casalemedia.com",
-      "criteo.com",
-      "criteo.net",
-      "doubleclick.net",
-      "googlesyndication.com",
-      "openx.net",
-      "outbrain.com",
-      "pubmatic.com",
-      "rubiconproject.com",
-      "smartadserver.com",
-      "taboola.com"
-    ],
-    "categorie": [
-      "generalista"
-    ],
-    "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
-    "campagna_probabile": {
-      "dominio": "doubleclick.net",
-      "giorni_consecutivi": 1
-    },
-    "posizionamento_consigliato": {
-      "zona": "sopra la piega",
-      "inserzionisti_rilevati_qui": 4,
-      "inserzionisti_rilevati_altrove": {}
-    },
-    "contatto_pubblicitario_url": "https://gds.it/pubblicita/"
-  },
-  {
-    "nome": "Tuttosport",
-    "formato": "304x154",
-    "formato_categoria": "default",
-    "quota": 4.9,
-    "segnali_osservati": 657,
-    "domini_ad_distinti": [
-      "adform.net",
-      "adition.com",
-      "adnxs.com",
-      "amazon-adsystem.com",
-      "casalemedia.com",
-      "criteo.com",
-      "criteo.net",
-      "doubleclick.net",
-      "google.com/pagead",
-      "googlesyndication.com",
-      "openx.net",
-      "outbrain.com",
-      "pubmatic.com",
-      "rubiconproject.com",
-      "smartadserver.com",
-      "taboola.com"
-    ],
-    "categorie": [
-      "sport"
-    ],
-    "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
-    "campagna_probabile": {
-      "dominio": "criteo.com",
-      "giorni_consecutivi": 1
-    },
-    "posizionamento_consigliato": {
-      "zona": "sopra la piega",
-      "inserzionisti_rilevati_qui": 11,
-      "inserzionisti_rilevati_altrove": {}
-    },
-    "contatto_pubblicitario_url": "https://www.sportnetwork.it/"
-  },
-  {
-    "nome": "Corriere dello Sport",
-    "formato": "304x154",
-    "formato_categoria": "default",
-    "quota": 4.8,
-    "segnali_osservati": 644,
-    "domini_ad_distinti": [
-      "adform.net",
-      "adition.com",
-      "adnxs.com",
-      "amazon-adsystem.com",
-      "casalemedia.com",
-      "criteo.com",
-      "criteo.net",
-      "doubleclick.net",
-      "googlesyndication.com",
-      "openx.net",
-      "outbrain.com",
-      "pubmatic.com",
-      "rubiconproject.com",
-      "smartadserver.com",
-      "taboola.com"
-    ],
-    "categorie": [
-      "sport"
-    ],
-    "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
-    "campagna_probabile": {
-      "dominio": "adnxs.com",
-      "giorni_consecutivi": 1
-    },
-    "posizionamento_consigliato": {
-      "zona": "sopra la piega",
-      "inserzionisti_rilevati_qui": 9,
-      "inserzionisti_rilevati_altrove": {}
-    },
-    "contatto_pubblicitario_url": "https://www.sportnetwork.it/"
-  },
-  {
-    "nome": "Punto Informatico",
-    "formato": "Formato vario",
-    "formato_categoria": "default",
-    "quota": 4.7,
-    "segnali_osservati": 635,
-    "domini_ad_distinti": [
-      "adform.net",
-      "adition.com",
-      "adnxs.com",
-      "amazon-adsystem.com",
-      "casalemedia.com",
-      "criteo.com",
-      "criteo.net",
-      "doubleclick.net",
-      "google.com/pagead",
-      "googlesyndication.com",
-      "openx.net",
-      "outbrain.com",
-      "pubmatic.com",
-      "rubiconproject.com",
-      "smartadserver.com",
-      "taboola.com"
-    ],
-    "categorie": [
-      "tech"
-    ],
-    "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
-    "campagna_probabile": {
-      "dominio": "doubleclick.net",
-      "giorni_consecutivi": 1
-    },
-    "posizionamento_consigliato": {
-      "zona": "sopra la piega",
-      "inserzionisti_rilevati_qui": 4,
-      "inserzionisti_rilevati_altrove": {}
-    },
-    "contatto_pubblicitario_url": "https://www.punto-informatico.it/pubblicita/"
-  },
-  {
     "nome": "HDblog",
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 4.5,
-    "segnali_osservati": 598,
+    "segnali_osservati": 646,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -396,8 +355,8 @@
       "tech"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -410,11 +369,52 @@
     "contatto_pubblicitario_url": "https://www.hdnetwork.it/pubblicita/"
   },
   {
-    "nome": "Gazzetta del Sud",
+    "nome": "Punto Informatico",
     "formato": "Formato vario",
     "formato_categoria": "default",
+    "quota": 4.5,
+    "segnali_osservati": 649,
+    "domini_ad_distinti": [
+      "adform.net",
+      "adition.com",
+      "adnxs.com",
+      "amazon-adsystem.com",
+      "casalemedia.com",
+      "criteo.com",
+      "criteo.net",
+      "doubleclick.net",
+      "google.com/pagead",
+      "googlesyndication.com",
+      "openx.net",
+      "outbrain.com",
+      "pubmatic.com",
+      "rubiconproject.com",
+      "smartadserver.com",
+      "taboola.com"
+    ],
+    "categorie": [
+      "tech"
+    ],
+    "prima_osservazione": "2026-09-03",
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
+    "campagna_probabile": {
+      "dominio": "doubleclick.net",
+      "giorni_consecutivi": 1
+    },
+    "posizionamento_consigliato": {
+      "zona": "sopra la piega",
+      "inserzionisti_rilevati_qui": 4,
+      "inserzionisti_rilevati_altrove": {}
+    },
+    "contatto_pubblicitario_url": "https://www.punto-informatico.it/pubblicita/"
+  },
+  {
+    "nome": "Gazzetta del Sud",
+    "formato": "300x250",
+    "formato_categoria": "native",
     "quota": 4.2,
-    "segnali_osservati": 560,
+    "segnali_osservati": 608,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -435,25 +435,65 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
     },
     "posizionamento_consigliato": {
       "zona": "sopra la piega",
-      "inserzionisti_rilevati_qui": 4,
+      "inserzionisti_rilevati_qui": 5,
       "inserzionisti_rilevati_altrove": {}
     },
     "contatto_pubblicitario_url": "https://gazzettadelsud.it/pubblicita/"
+  },
+  {
+    "nome": "L'Eco di Bergamo",
+    "formato": "970x250",
+    "formato_categoria": "banner",
+    "quota": 2.7,
+    "segnali_osservati": 385,
+    "domini_ad_distinti": [
+      "adform.net",
+      "adition.com",
+      "adnxs.com",
+      "amazon-adsystem.com",
+      "casalemedia.com",
+      "criteo.com",
+      "criteo.net",
+      "doubleclick.net",
+      "google.com/pagead",
+      "googlesyndication.com",
+      "openx.net",
+      "outbrain.com",
+      "pubmatic.com",
+      "rubiconproject.com",
+      "smartadserver.com"
+    ],
+    "categorie": [
+      "generalista"
+    ],
+    "prima_osservazione": "2026-09-03",
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
+    "campagna_probabile": {
+      "dominio": "adnxs.com",
+      "giorni_consecutivi": 1
+    },
+    "posizionamento_consigliato": {
+      "zona": "sopra la piega",
+      "inserzionisti_rilevati_qui": 5,
+      "inserzionisti_rilevati_altrove": {}
+    },
+    "contatto_pubblicitario_url": "https://www.spm.it/?int_source=leco-di-bergamo&int_campaign=sesaab.is_mobile.False&int_medium=leco-di-bergamo.menu-left-v3.autopromo&int_content=701.pubblicita"
   },
   {
     "nome": "Io Donna",
     "formato": "300x310",
     "formato_categoria": "native",
     "quota": 2.7,
-    "segnali_osservati": 358,
+    "segnali_osservati": 381,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -478,8 +518,8 @@
       "gossip"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -496,7 +536,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 2.6,
-    "segnali_osservati": 354,
+    "segnali_osservati": 377,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -520,8 +560,8 @@
       "lifestyle"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -534,90 +574,11 @@
     "contatto_pubblicitario_url": "https://www.cairorcsmedia.it/i-nostri-brand/amica/?intcmp=fonteAmica"
   },
   {
-    "nome": "L'Eco di Bergamo",
-    "formato": "970x250",
-    "formato_categoria": "banner",
-    "quota": 2.5,
-    "segnali_osservati": 333,
-    "domini_ad_distinti": [
-      "adform.net",
-      "adition.com",
-      "adnxs.com",
-      "amazon-adsystem.com",
-      "casalemedia.com",
-      "criteo.com",
-      "criteo.net",
-      "doubleclick.net",
-      "google.com/pagead",
-      "googlesyndication.com",
-      "openx.net",
-      "outbrain.com",
-      "pubmatic.com",
-      "rubiconproject.com",
-      "smartadserver.com"
-    ],
-    "categorie": [
-      "generalista"
-    ],
-    "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
-    "campagna_probabile": {
-      "dominio": "google.com/pagead",
-      "giorni_consecutivi": 1
-    },
-    "posizionamento_consigliato": {
-      "zona": "sopra la piega",
-      "inserzionisti_rilevati_qui": 5,
-      "inserzionisti_rilevati_altrove": {}
-    },
-    "contatto_pubblicitario_url": "https://www.spm.it/?int_source=leco-di-bergamo&int_campaign=sesaab.is_mobile.False&int_medium=leco-di-bergamo.menu-left-v3.autopromo&int_content=701.pubblicita"
-  },
-  {
-    "nome": "Il Giornale",
-    "formato": "Formato vario",
-    "formato_categoria": "default",
-    "quota": 2.3,
-    "segnali_osservati": 309,
-    "domini_ad_distinti": [
-      "adform.net",
-      "adnxs.com",
-      "amazon-adsystem.com",
-      "casalemedia.com",
-      "criteo.com",
-      "criteo.net",
-      "doubleclick.net",
-      "googlesyndication.com",
-      "openx.net",
-      "outbrain.com",
-      "pubmatic.com",
-      "rubiconproject.com",
-      "smartadserver.com",
-      "taboola.com"
-    ],
-    "categorie": [
-      "generalista"
-    ],
-    "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
-    "campagna_probabile": {
-      "dominio": "doubleclick.net",
-      "giorni_consecutivi": 1
-    },
-    "posizionamento_consigliato": {
-      "zona": "sopra la piega",
-      "inserzionisti_rilevati_qui": 6,
-      "inserzionisti_rilevati_altrove": {}
-    },
-    "contatto_pubblicitario_url": "https://www.ilgiornale.it/pubblicita-elettorale/"
-  },
-  {
     "nome": "La Nuova Sardegna",
     "formato": "728x90",
     "formato_categoria": "banner",
     "quota": 2.3,
-    "segnali_osservati": 310,
+    "segnali_osservati": 334,
     "domini_ad_distinti": [
       "adnxs.com",
       "amazon-adsystem.com",
@@ -634,8 +595,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "amazon-adsystem.com",
       "giorni_consecutivi": 1
@@ -653,8 +614,8 @@
     "nome": "La Gazzetta dello Sport",
     "formato": "299x343",
     "formato_categoria": "native",
-    "quota": 2.1,
-    "segnali_osservati": 282,
+    "quota": 2.3,
+    "segnali_osservati": 324,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -677,8 +638,8 @@
       "sport"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "googlesyndication.com",
       "giorni_consecutivi": 1
@@ -691,11 +652,11 @@
     "contatto_pubblicitario_url": "https://www.cairorcsmedia.it/?intcmp=fontegazzetta"
   },
   {
-    "nome": "Corriere della Sera",
-    "formato": "827x262",
-    "formato_categoria": "banner",
-    "quota": 2.0,
-    "segnali_osservati": 266,
+    "nome": "Il Giornale",
+    "formato": "Formato vario",
+    "formato_categoria": "default",
+    "quota": 2.2,
+    "segnali_osservati": 317,
     "domini_ad_distinti": [
       "adform.net",
       "adnxs.com",
@@ -716,8 +677,47 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
+    "campagna_probabile": {
+      "dominio": "doubleclick.net",
+      "giorni_consecutivi": 1
+    },
+    "posizionamento_consigliato": {
+      "zona": "sopra la piega",
+      "inserzionisti_rilevati_qui": 6,
+      "inserzionisti_rilevati_altrove": {}
+    },
+    "contatto_pubblicitario_url": "https://www.ilgiornale.it/pubblicita-elettorale/"
+  },
+  {
+    "nome": "Corriere della Sera",
+    "formato": "827x262",
+    "formato_categoria": "banner",
+    "quota": 2.1,
+    "segnali_osservati": 302,
+    "domini_ad_distinti": [
+      "adform.net",
+      "adnxs.com",
+      "amazon-adsystem.com",
+      "casalemedia.com",
+      "criteo.com",
+      "criteo.net",
+      "doubleclick.net",
+      "googlesyndication.com",
+      "openx.net",
+      "outbrain.com",
+      "pubmatic.com",
+      "rubiconproject.com",
+      "smartadserver.com",
+      "taboola.com"
+    ],
+    "categorie": [
+      "generalista"
+    ],
+    "prima_osservazione": "2026-09-03",
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "amazon-adsystem.com",
       "giorni_consecutivi": 1
@@ -735,8 +735,8 @@
     "nome": "Il Piccolo",
     "formato": "728x90",
     "formato_categoria": "banner",
-    "quota": 1.8,
-    "segnali_osservati": 247,
+    "quota": 1.9,
+    "segnali_osservati": 269,
     "domini_ad_distinti": [
       "amazon-adsystem.com",
       "criteo.com",
@@ -750,8 +750,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "amazon-adsystem.com",
       "giorni_consecutivi": 1
@@ -770,7 +770,7 @@
     "formato": "300x250",
     "formato_categoria": "native",
     "quota": 1.8,
-    "segnali_osservati": 243,
+    "segnali_osservati": 260,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -791,8 +791,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -809,7 +809,7 @@
     "formato": "300x250",
     "formato_categoria": "native",
     "quota": 1.2,
-    "segnali_osservati": 161,
+    "segnali_osservati": 172,
     "domini_ad_distinti": [
       "adform.net",
       "adnxs.com",
@@ -828,8 +828,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -845,8 +845,8 @@
     "nome": "Il Fatto Quotidiano",
     "formato": "Formato vario",
     "formato_categoria": "default",
-    "quota": 1.1,
-    "segnali_osservati": 153,
+    "quota": 1.2,
+    "segnali_osservati": 170,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -869,11 +869,11 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-16",
-    "giorni_scansionati": 11,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 12,
     "campagna_probabile": {
       "dominio": "googlesyndication.com",
-      "giorni_consecutivi": 0
+      "giorni_consecutivi": 1
     },
     "posizionamento_consigliato": {
       "zona": "sopra la piega",
@@ -883,51 +883,11 @@
     "contatto_pubblicitario_url": "https://www.ilfattoquotidiano.it/la-tua-pubblicita-sul-fatto-quotidiano/"
   },
   {
-    "nome": "Libero Quotidiano",
-    "formato": "300x250",
-    "formato_categoria": "native",
-    "quota": 0.7,
-    "segnali_osservati": 91,
-    "domini_ad_distinti": [
-      "adform.net",
-      "adnxs.com",
-      "amazon-adsystem.com",
-      "casalemedia.com",
-      "criteo.com",
-      "criteo.net",
-      "doubleclick.net",
-      "googlesyndication.com",
-      "openx.net",
-      "outbrain.com",
-      "pubmatic.com",
-      "rubiconproject.com",
-      "smartadserver.com"
-    ],
-    "categorie": [
-      "generalista"
-    ],
-    "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
-    "campagna_probabile": {
-      "dominio": "doubleclick.net",
-      "giorni_consecutivi": 1
-    },
-    "posizionamento_consigliato": {
-      "zona": "sotto la piega",
-      "inserzionisti_rilevati_qui": 1,
-      "inserzionisti_rilevati_altrove": {
-        "sopra la piega": 9
-      }
-    },
-    "contatto_pubblicitario_url": "https://www.liberoquotidiano.it/pubblicita/"
-  },
-  {
     "nome": "Domani",
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.7,
-    "segnali_osservati": 98,
+    "segnali_osservati": 105,
     "domini_ad_distinti": [
       "adnxs.com",
       "amazon-adsystem.com",
@@ -942,21 +902,21 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "criteo.com",
       "giorni_consecutivi": 1
     },
     "posizionamento_consigliato": null,
-    "contatto_pubblicitario_url": null
+    "contatto_pubblicitario_url": "https://www.editorialedomani.it/politica/italia/pubblicita-occulta-rai-spende-1-4-milioni-euro-razza-poltrona-yydqcuof"
   },
   {
     "nome": "Il Mattino",
     "formato": "970x250",
     "formato_categoria": "banner",
     "quota": 0.7,
-    "segnali_osservati": 99,
+    "segnali_osservati": 107,
     "domini_ad_distinti": [
       "amazon-adsystem.com",
       "criteo.com",
@@ -971,8 +931,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "amazon-adsystem.com",
       "giorni_consecutivi": 1
@@ -991,7 +951,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.7,
-    "segnali_osservati": 98,
+    "segnali_osservati": 106,
     "domini_ad_distinti": [
       "amazon-adsystem.com",
       "criteo.com",
@@ -1006,8 +966,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "amazon-adsystem.com",
       "giorni_consecutivi": 1
@@ -1024,7 +984,7 @@
     "formato": "300x250",
     "formato_categoria": "native",
     "quota": 0.7,
-    "segnali_osservati": 93,
+    "segnali_osservati": 101,
     "domini_ad_distinti": [
       "amazon-adsystem.com",
       "criteo.com",
@@ -1039,8 +999,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "amazon-adsystem.com",
       "giorni_consecutivi": 1
@@ -1057,7 +1017,7 @@
     "formato": "300x250",
     "formato_categoria": "native",
     "quota": 0.7,
-    "segnali_osservati": 99,
+    "segnali_osservati": 101,
     "domini_ad_distinti": [
       "adform.net",
       "adition.com",
@@ -1079,8 +1039,8 @@
       "finanza"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -1097,7 +1057,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.7,
-    "segnali_osservati": 88,
+    "segnali_osservati": 96,
     "domini_ad_distinti": [
       "adnxs.com",
       "amazon-adsystem.com",
@@ -1113,8 +1073,8 @@
       "lifestyle"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -1131,7 +1091,7 @@
     "formato": "300x600",
     "formato_categoria": "native",
     "quota": 0.6,
-    "segnali_osservati": 82,
+    "segnali_osservati": 89,
     "domini_ad_distinti": [
       "amazon-adsystem.com",
       "criteo.com",
@@ -1145,8 +1105,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "amazon-adsystem.com",
       "giorni_consecutivi": 1
@@ -1159,11 +1119,51 @@
     "contatto_pubblicitario_url": "https://www.piemmemedia.it/"
   },
   {
+    "nome": "Libero Quotidiano",
+    "formato": "300x250",
+    "formato_categoria": "native",
+    "quota": 0.6,
+    "segnali_osservati": 92,
+    "domini_ad_distinti": [
+      "adform.net",
+      "adnxs.com",
+      "amazon-adsystem.com",
+      "casalemedia.com",
+      "criteo.com",
+      "criteo.net",
+      "doubleclick.net",
+      "googlesyndication.com",
+      "openx.net",
+      "outbrain.com",
+      "pubmatic.com",
+      "rubiconproject.com",
+      "smartadserver.com"
+    ],
+    "categorie": [
+      "generalista"
+    ],
+    "prima_osservazione": "2026-09-03",
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
+    "campagna_probabile": {
+      "dominio": "doubleclick.net",
+      "giorni_consecutivi": 1
+    },
+    "posizionamento_consigliato": {
+      "zona": "sotto la piega",
+      "inserzionisti_rilevati_qui": 1,
+      "inserzionisti_rilevati_altrove": {
+        "sopra la piega": 9
+      }
+    },
+    "contatto_pubblicitario_url": "https://www.liberoquotidiano.it/pubblicita/"
+  },
+  {
     "nome": "Avvenire",
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.5,
-    "segnali_osservati": 71,
+    "segnali_osservati": 78,
     "domini_ad_distinti": [
       "amazon-adsystem.com",
       "criteo.com",
@@ -1177,8 +1177,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -1191,7 +1191,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.5,
-    "segnali_osservati": 66,
+    "segnali_osservati": 72,
     "domini_ad_distinti": [
       "adform.net",
       "adnxs.com",
@@ -1205,8 +1205,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "amazon-adsystem.com",
       "giorni_consecutivi": 1
@@ -1219,7 +1219,7 @@
     "formato": "300x250",
     "formato_categoria": "native",
     "quota": 0.5,
-    "segnali_osservati": 67,
+    "segnali_osservati": 68,
     "domini_ad_distinti": [
       "adform.net",
       "adnxs.com",
@@ -1239,8 +1239,8 @@
       "finanza"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -1257,7 +1257,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.5,
-    "segnali_osservati": 67,
+    "segnali_osservati": 69,
     "domini_ad_distinti": [
       "adnxs.com",
       "amazon-adsystem.com",
@@ -1273,8 +1273,8 @@
       "lifestyle"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -1291,7 +1291,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.5,
-    "segnali_osservati": 65,
+    "segnali_osservati": 71,
     "domini_ad_distinti": [
       "amazon-adsystem.com",
       "criteo.com",
@@ -1304,14 +1304,14 @@
       "tech"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
     },
     "posizionamento_consigliato": null,
-    "contatto_pubblicitario_url": "https://www.dday.it/infos/pubblicita"
+    "contatto_pubblicitario_url": "https://www.dday.it/news/39/hisense-un-utente-decifra-il-traffico-della-tv-trasmette-ogni-2-7-secondi-quel-che-vedi-ad-una-azienda-pubblicitaria"
   },
   {
     "nome": "Il Quotidiano del Sud",
@@ -1331,7 +1331,7 @@
     "giorni_scansionati": 10,
     "campagna_probabile": {
       "dominio": "googlesyndication.com",
-      "giorni_consecutivi": 1
+      "giorni_consecutivi": 0
     },
     "posizionamento_consigliato": null,
     "contatto_pubblicitario_url": "https://www.quotidianodelsud.it/pubblicita"
@@ -1341,7 +1341,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.3,
-    "segnali_osservati": 35,
+    "segnali_osservati": 38,
     "domini_ad_distinti": [
       "doubleclick.net",
       "googlesyndication.com"
@@ -1351,8 +1351,8 @@
       "lifestyle"
     ],
     "prima_osservazione": "2026-09-09",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "googlesyndication.com",
       "giorni_consecutivi": 1
@@ -1365,7 +1365,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.3,
-    "segnali_osservati": 38,
+    "segnali_osservati": 41,
     "domini_ad_distinti": [
       "casalemedia.com",
       "doubleclick.net",
@@ -1378,10 +1378,10 @@
       "lifestyle"
     ],
     "prima_osservazione": "2026-09-28",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 8,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 9,
     "campagna_probabile": {
-      "dominio": "rubiconproject.com",
+      "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
     },
     "posizionamento_consigliato": null,
@@ -1392,7 +1392,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.2,
-    "segnali_osservati": 26,
+    "segnali_osservati": 32,
     "domini_ad_distinti": [
       "criteo.com",
       "criteo.net",
@@ -1404,21 +1404,21 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 12,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 13,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
     },
     "posizionamento_consigliato": null,
-    "contatto_pubblicitario_url": "https://www.lastampa.it/la-zampa/2026/11/22/news/cane_concessionaria_cure_adozione-425741361/"
+    "contatto_pubblicitario_url": "https://www.manzoniadvertising.com/it/"
   },
   {
     "nome": "Wired Italia",
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.2,
-    "segnali_osservati": 26,
+    "segnali_osservati": 28,
     "domini_ad_distinti": [
       "doubleclick.net",
       "googlesyndication.com"
@@ -1427,8 +1427,8 @@
       "tech"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -1473,7 +1473,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.2,
-    "segnali_osservati": 26,
+    "segnali_osservati": 28,
     "domini_ad_distinti": [
       "doubleclick.net",
       "googlesyndication.com"
@@ -1482,8 +1482,8 @@
       "food"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -1496,7 +1496,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.2,
-    "segnali_osservati": 22,
+    "segnali_osservati": 24,
     "domini_ad_distinti": [
       "doubleclick.net",
       "googlesyndication.com"
@@ -1505,8 +1505,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-14",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 11,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 12,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -1519,7 +1519,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.1,
-    "segnali_osservati": 18,
+    "segnali_osservati": 19,
     "domini_ad_distinti": [
       "doubleclick.net",
       "googlesyndication.com"
@@ -1530,8 +1530,8 @@
       "gossip"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -1544,7 +1544,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.1,
-    "segnali_osservati": 18,
+    "segnali_osservati": 19,
     "domini_ad_distinti": [
       "doubleclick.net",
       "googlesyndication.com"
@@ -1554,8 +1554,8 @@
       "lifestyle"
     ],
     "prima_osservazione": "2026-09-03",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 13,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 14,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
@@ -1568,7 +1568,7 @@
     "formato": "Formato vario",
     "formato_categoria": "default",
     "quota": 0.1,
-    "segnali_osservati": 11,
+    "segnali_osservati": 12,
     "domini_ad_distinti": [
       "doubleclick.net",
       "googlesyndication.com"
@@ -1577,8 +1577,8 @@
       "generalista"
     ],
     "prima_osservazione": "2026-09-28",
-    "ultima_osservazione": "2026-11-23",
-    "giorni_scansionati": 9,
+    "ultima_osservazione": "2026-11-30",
+    "giorni_scansionati": 10,
     "campagna_probabile": {
       "dominio": "doubleclick.net",
       "giorni_consecutivi": 1
