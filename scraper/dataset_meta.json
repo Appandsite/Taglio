@@ -1,5 +1,5 @@
 {
-  "ultimo_run_timestamp_utc": "2026-11-30T15:19:16.930245+00:00",
+  "ultimo_run_timestamp_utc": "2026-12-07T15:09:40.851500+00:00",
   "ultimo_run_esito": "OK",
   "ultimo_run_motivi_scarto": [],
   "ultimo_run_testate_configurate": 67,
@@ -27,6 +27,8 @@
     "Il Mattino",
     "Il Messaggero",
     "Il Piccolo",
+    "Il Quotidiano del Sud",
+    "Il Sole 24 Ore",
     "Il Tempo",
     "Internazionale",
     "Io Donna",
@@ -51,6 +53,6 @@
     "Wired Italia"
   ],
   "ultimo_run_testate_nel_dataset_candidato": 46,
-  "ultimo_aggiornamento": "2026-11-30",
-  "ultimo_aggiornamento_timestamp_utc": "2026-11-30T15:19:16.930245+00:00"
+  "ultimo_aggiornamento": "2026-12-07",
+  "ultimo_aggiornamento_timestamp_utc": "2026-12-07T15:09:40.851500+00:00"
 }
