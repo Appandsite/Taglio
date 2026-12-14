@@ -1,5 +1,5 @@
 {
-  "ultimo_run_timestamp_utc": "2026-12-07T15:09:40.851500+00:00",
+  "ultimo_run_timestamp_utc": "2026-12-14T20:46:13.001654+00:00",
   "ultimo_run_esito": "OK",
   "ultimo_run_motivi_scarto": [],
   "ultimo_run_testate_configurate": 67,
@@ -43,7 +43,6 @@
     "La Repubblica",
     "La Stampa",
     "Libero Quotidiano",
-    "MF Milano Finanza",
     "Oggi",
     "Punto Informatico",
     "Quotidiano di Puglia",
@@ -53,6 +52,6 @@
     "Wired Italia"
   ],
   "ultimo_run_testate_nel_dataset_candidato": 46,
-  "ultimo_aggiornamento": "2026-12-07",
-  "ultimo_aggiornamento_timestamp_utc": "2026-12-07T15:09:40.851500+00:00"
+  "ultimo_aggiornamento": "2026-12-14",
+  "ultimo_aggiornamento_timestamp_utc": "2026-12-14T20:46:13.001654+00:00"
 }
